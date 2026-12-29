@@ -7,6 +7,6 @@ raku -e 'use NativeCall'
 
 /opt/rakudo-pkg/bin/raku -I. bin/zef --install-to=home --force-install install .
 
-echo "Don't forget to add '~/.raku/bin' to your PATH,"
+echo "Don't forget to add '~/.local/share/raku/bin' to your PATH,"
 echo "e.g. by adding this to .profile:"
-echo "export PATH=~/.raku/bin:\$PATH"
+echo "export PATH=~/.local/share/raku/bin:\$PATH"
